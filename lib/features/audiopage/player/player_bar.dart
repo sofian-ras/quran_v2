@@ -15,7 +15,7 @@ import 'package:nabd/blocs/bloc/bloc/player_bar_bloc.dart';
 import 'package:nabd/blocs/bloc/player_bloc_bloc.dart';
 import 'package:nabd/GlobalHelpers/constants.dart';
 import 'package:nabd/GlobalHelpers/hive_helper.dart';
-import 'package:nabd/core/home.dart';
+import 'package:nabd/features/home.dart';
 
 import 'package:quran/quran.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';

@@ -1,4 +1,4 @@
-import 'package:nabd/core/QuranPages/helpers/translation/translation_info.dart';
+import 'package:nabd/features/QuranPages/helpers/translation/translation_info.dart';
 
 enum Translation {
   baghawy,

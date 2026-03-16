@@ -3,8 +3,8 @@ import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:nabd/core/hadith/models/hadith.dart';
-import 'package:nabd/core/hadith/views/widgets/screenshot_preview.dart';
+import 'package:nabd/features/hadith/models/hadith.dart';
+import 'package:nabd/features/hadith/views/widgets/screenshot_preview.dart';
 import 'package:share_plus/share_plus.dart';
 
 class SharingOptions extends StatefulWidget {

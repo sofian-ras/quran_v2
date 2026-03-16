@@ -1,4 +1,4 @@
-import 'package:nabd/core/QuranPages/helpers/translation/translationdata.dart';
+import 'package:nabd/features/QuranPages/helpers/translation/translationdata.dart';
 
 class TranslationData {
   final String typeText;

@@ -3,7 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:fluttertoast/fluttertoast.dart';
 import 'package:nabd/GlobalHelpers/constants.dart';
 import 'package:nabd/GlobalHelpers/hive_helper.dart';
-import 'package:nabd/core/azkar/model/dua_model.dart';
+import 'package:nabd/features/azkar/model/dua_model.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class ZikrPage extends StatefulWidget {

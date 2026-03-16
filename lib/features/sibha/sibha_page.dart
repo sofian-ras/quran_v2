@@ -6,8 +6,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:nabd/GlobalHelpers/constants.dart';
 import 'package:nabd/GlobalHelpers/hive_helper.dart';
-import 'package:nabd/core/sibha/models/tasbeh.dart';
-import 'package:nabd/core/sibha/widgets/add_tasbeeh_dialog.dart';
+import 'package:nabd/features/sibha/models/tasbeh.dart';
+import 'package:nabd/features/sibha/widgets/add_tasbeeh_dialog.dart';
 
 class SibhaPage extends StatefulWidget {
   const SibhaPage({super.key});

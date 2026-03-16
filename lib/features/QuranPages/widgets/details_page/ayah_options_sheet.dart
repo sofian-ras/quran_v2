@@ -13,10 +13,10 @@ import 'package:modal_bottom_sheet/modal_bottom_sheet.dart';
 import 'package:nabd/GlobalHelpers/constants.dart';
 import 'package:nabd/GlobalHelpers/hive_helper.dart';
 import 'package:nabd/blocs/bloc/quran_page_player_bloc.dart';
-import 'package:nabd/core/QuranPages/helpers/quran_audio_helper.dart';
-import 'package:nabd/core/QuranPages/helpers/quran_data.dart';
-import 'package:nabd/core/QuranPages/widgets/details_page/share_ayah_dialog.dart';
-import 'package:nabd/core/home.dart';
+import 'package:nabd/features/QuranPages/helpers/quran_audio_helper.dart';
+import 'package:nabd/features/QuranPages/helpers/quran_data.dart';
+import 'package:nabd/features/QuranPages/widgets/details_page/share_ayah_dialog.dart';
+import 'package:nabd/features/home.dart';
 import 'package:quran/quran.dart' as quran;
 
 class AyahOptionsSheet extends StatefulWidget {

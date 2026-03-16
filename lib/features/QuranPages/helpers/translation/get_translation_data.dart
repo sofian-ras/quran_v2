@@ -2,10 +2,10 @@ import 'dart:convert';
 import 'dart:io';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/services.dart';
-import 'package:nabd/core/QuranPages/helpers/translation/translations/muyassar.dart';
-import 'package:nabd/core/QuranPages/helpers/translation/translations/sahih_english.dart';
-import 'package:nabd/core/QuranPages/helpers/translation/translation_info.dart';
-import 'package:nabd/core/QuranPages/helpers/translation/translationdata.dart';
+import 'package:nabd/features/QuranPages/helpers/translation/translations/muyassar.dart';
+import 'package:nabd/features/QuranPages/helpers/translation/translations/sahih_english.dart';
+import 'package:nabd/features/QuranPages/helpers/translation/translation_info.dart';
+import 'package:nabd/features/QuranPages/helpers/translation/translationdata.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:quran/quran.dart' as q;
 String getVerseTranslationForVerseByVerse(var data,

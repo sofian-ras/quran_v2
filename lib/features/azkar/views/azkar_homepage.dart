@@ -4,10 +4,10 @@ import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:nabd/GlobalHelpers/constants.dart';
 import 'package:nabd/GlobalHelpers/hive_helper.dart';
-import 'package:nabd/core/azkar/data/azkar.dart';
+import 'package:nabd/features/azkar/data/azkar.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:nabd/core/azkar/model/dua_model.dart';
-import 'package:nabd/core/azkar/views/zikr_detailspage.dart';
+import 'package:nabd/features/azkar/model/dua_model.dart';
+import 'package:nabd/features/azkar/views/zikr_detailspage.dart';
 import 'package:quran/quran.dart';
 import 'package:superellipse_shape/superellipse_shape.dart';
 

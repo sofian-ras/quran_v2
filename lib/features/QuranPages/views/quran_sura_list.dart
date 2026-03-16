@@ -16,8 +16,8 @@ import 'package:iconsax/iconsax.dart';
 import 'package:nabd/blocs/bloc/quran_page_player_bloc.dart';
 import 'package:nabd/GlobalHelpers/constants.dart';
 import 'package:nabd/GlobalHelpers/hive_helper.dart';
-import 'package:nabd/core/QuranPages/views/quranDetailsPage.dart';
-import 'package:nabd/core/widgets/hizb_quarter_circle.dart';
+import 'package:nabd/features/QuranPages/views/quranDetailsPage.dart';
+import 'package:nabd/features/widgets/hizb_quarter_circle.dart';
 import 'package:nabd/models/surah.dart';
 
 import 'package:path_provider/path_provider.dart';

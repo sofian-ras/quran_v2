@@ -11,10 +11,10 @@ import 'package:fluttertoast/fluttertoast.dart';
 import 'package:modal_bottom_sheet/modal_bottom_sheet.dart';
 import 'package:nabd/GlobalHelpers/constants.dart';
 import 'package:nabd/GlobalHelpers/hive_helper.dart';
-import 'package:nabd/core/QuranPages/helpers/remove_html_tags.dart';
-import 'package:nabd/core/QuranPages/helpers/translation/get_translation_data.dart'
+import 'package:nabd/features/QuranPages/helpers/remove_html_tags.dart';
+import 'package:nabd/features/QuranPages/helpers/translation/get_translation_data.dart'
     as translate;
-import 'package:nabd/core/QuranPages/views/screenshot_preview.dart';
+import 'package:nabd/features/QuranPages/views/screenshot_preview.dart';
 import 'package:nabd/models/TranslationInfo.dart'; // Ensure correct import for translationDataList if not global
 import 'package:permission_handler/permission_handler.dart';
 import 'package:quran/quran.dart' as quran;
@@ -25,7 +25,7 @@ import 'package:share_plus/share_plus.dart';
 // Based on file analysis, it seemed to be used directly. 
 // I will assume it's available via an import (e.g. translationdata.dart) or likely I should pass it if it's dynamic.
 // But quranDetailsPage was accessing it directly.
-import 'package:nabd/core/QuranPages/helpers/translation/translationdata.dart'; // Checking if this exists
+import 'package:nabd/features/QuranPages/helpers/translation/translationdata.dart'; // Checking if this exists
 
 class ShareAyahDialog extends StatefulWidget {
   final int surahNumber;

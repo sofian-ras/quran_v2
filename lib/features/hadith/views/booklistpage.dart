@@ -8,8 +8,8 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:fluttericon/entypo_icons.dart';
 import 'package:nabd/GlobalHelpers/constants.dart';
 import 'package:nabd/GlobalHelpers/hive_helper.dart';
-import 'package:nabd/core/hadith/models/hadith_min.dart';
-import 'package:nabd/core/hadith/views/hadithdetailspage.dart';
+import 'package:nabd/features/hadith/models/hadith_min.dart';
+import 'package:nabd/features/hadith/views/hadithdetailspage.dart';
 import 'package:quran/quran.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 

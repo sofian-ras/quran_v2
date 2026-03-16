@@ -7,8 +7,8 @@ import 'package:flutter/material.dart' as m;
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:nabd/GlobalHelpers/constants.dart';
 import 'package:nabd/GlobalHelpers/hive_helper.dart';
-import 'package:nabd/core/hadith/models/hadith.dart';
-import 'package:nabd/core/hadith/views/widgets/sharing_options.dart';
+import 'package:nabd/features/hadith/models/hadith.dart';
+import 'package:nabd/features/hadith/views/widgets/sharing_options.dart';
 
 class HadithDetailsPage extends StatefulWidget {
   String id;

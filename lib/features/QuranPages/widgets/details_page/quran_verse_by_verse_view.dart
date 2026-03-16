@@ -16,12 +16,12 @@ import 'package:modal_bottom_sheet/modal_bottom_sheet.dart';
 import 'package:nabd/GlobalHelpers/constants.dart';
 import 'package:nabd/GlobalHelpers/hive_helper.dart';
 import 'package:nabd/blocs/bloc/quran_page_player_bloc.dart';
-import 'package:nabd/core/home.dart';
-import 'package:nabd/core/QuranPages/helpers/convertNumberToAr.dart';
-import 'package:nabd/core/QuranPages/helpers/translation/get_translation_data.dart'
+import 'package:nabd/features/home.dart';
+import 'package:nabd/features/QuranPages/helpers/convertNumberToAr.dart';
+import 'package:nabd/features/QuranPages/helpers/translation/get_translation_data.dart'
     as get_translation_data;
-import 'package:nabd/core/QuranPages/widgets/bismallah.dart';
-import 'package:nabd/core/QuranPages/widgets/header_widget.dart';
+import 'package:nabd/features/QuranPages/widgets/bismallah.dart';
+import 'package:nabd/features/QuranPages/widgets/header_widget.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:quran/quran.dart' as quran;
 import 'package:scrollable_positioned_list/scrollable_positioned_list.dart';

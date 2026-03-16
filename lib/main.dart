@@ -26,11 +26,11 @@ import 'package:nabd/GlobalHelpers/constants.dart';
 import 'package:nabd/GlobalHelpers/hive_helper.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:easy_localization/easy_localization.dart' as ez;
-import 'package:nabd/core/audiopage/player/player_bar.dart';
-import 'package:nabd/core/home.dart';
-import 'package:nabd/core/notifications/data/40hadith.dart';
-import 'package:nabd/core/notifications/views/small_notification_popup.dart';
-import 'package:nabd/core/splash/splash_screen.dart';
+import 'package:nabd/features/audiopage/player/player_bar.dart';
+import 'package:nabd/features/home.dart';
+import 'package:nabd/features/notifications/data/40hadith.dart';
+import 'package:nabd/features/notifications/views/small_notification_popup.dart';
+import 'package:nabd/features/splash/splash_screen.dart';
 // import 'package:nabd/views/notifications/alert_window_notifcations.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:permission_handler/permission_handler.dart';
@@ -42,6 +42,7 @@ import 'package:workmanager/workmanager.dart';
 import 'GlobalHelpers/messaging_helper.dart';
 // import 'package:alarm/alarm.dart';
 final AudioPlayer audioPlayer = AudioPlayer();
+final PlayerBarBloc playerbarBloc = PlayerBarBloc();
 
 
 // import 'package:android_alarm_manager_plus/android_alarm_manager_plus.dart';
@@ -79,6 +80,7 @@ void main() async {
       supportedLocales: const [
         Locale("ar"),
         Locale('en'),
+        Locale('fr'),
         Locale('de'),
         Locale("am"),
         // Locale("jp"),

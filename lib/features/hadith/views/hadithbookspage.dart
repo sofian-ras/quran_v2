@@ -11,8 +11,8 @@ import 'package:fluttericon/mfg_labs_icons.dart';
 import 'package:fluttericon/typicons_icons.dart';
 import 'package:nabd/GlobalHelpers/constants.dart';
 import 'package:nabd/GlobalHelpers/hive_helper.dart';
-import 'package:nabd/core/hadith/models/category.dart';
-import 'package:nabd/core/hadith/views/booklistpage.dart';
+import 'package:nabd/features/hadith/models/category.dart';
+import 'package:nabd/features/hadith/views/booklistpage.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class HadithBooksPage extends StatefulWidget {

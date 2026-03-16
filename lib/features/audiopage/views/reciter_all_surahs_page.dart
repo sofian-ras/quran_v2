@@ -11,13 +11,13 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:fluttericon/font_awesome5_icons.dart';
 import 'package:fluttericon/font_awesome_icons.dart';
-import 'package:nabd/Core/audiopage/models/reciter.dart';
+import 'package:nabd/features/audiopage/models/reciter.dart';
 import 'package:nabd/blocs/bloc/player_bloc_bloc.dart';
 import 'package:nabd/GlobalHelpers/constants.dart';
 import 'package:nabd/GlobalHelpers/hive_helper.dart';
 import 'package:nabd/blocs/bloc/quran_page_player_bloc.dart';
-import 'package:nabd/core/audiopage/player/player_bar.dart';
-import 'package:nabd/core/home.dart';
+import 'package:nabd/features/audiopage/player/player_bar.dart';
+import 'package:nabd/features/home.dart';
 
 import 'package:quran/quran.dart' as quran;
 

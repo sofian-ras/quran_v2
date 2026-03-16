@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:nabd/GlobalHelpers/constants.dart';
 import 'package:nabd/GlobalHelpers/hive_helper.dart';
-import 'package:nabd/core/QuranPages/helpers/quran_page_utils.dart';
+import 'package:nabd/features/QuranPages/helpers/quran_page_utils.dart';
 import 'package:quran/quran.dart';
 
 class QuranPageHeader extends StatelessWidget {
