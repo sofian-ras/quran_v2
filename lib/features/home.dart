@@ -299,6 +299,8 @@ class _HomeState extends State<Home>
         return 'العربية';
       case 'en':
         return 'English';
+      case 'fr':
+        return 'Français';
       case 'de':
         return 'Deutsch';
       case 'am':
@@ -713,6 +715,7 @@ class _HomeState extends State<Home>
                               items: [
                                 const Locale("ar"),
                                 const Locale('en'),
+                                const Locale('fr'),
                                 const Locale('de'),
                                 const Locale("am"),
                                 // const Locale("jp"),
